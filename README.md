@@ -77,7 +77,7 @@ Ask your AI client:
 
 Prereqs: an npm account, the `mcp-publisher` CLI, and either a GitHub account (easiest) or DNS control of a domain.
 
-1. **Choose your namespace.** This repo's `server.json` uses `io.github.YOUR-USERNAME/panthera-fleet-mcp` — replace `TODO-YOUR-GITHUB-USERNAME` in both `server.json` and `package.json` (`mcpName` field, add it if missing: `"mcpName": "io.github.YOUR-USERNAME/panthera-fleet-mcp"`). For a branded domain namespace instead (`com.pantherahive/fleet-mcp`), use DNS auth in step 4.
+1. **Choose your namespace.** This repo's `server.json` uses `io.github.YOUR-USERNAME/panthera-fleet-mcp` — replace `Hotwodi` in both `server.json` and `package.json` (`mcpName` field, add it if missing: `"mcpName": "io.github.YOUR-USERNAME/panthera-fleet-mcp"`). For a branded domain namespace instead (`com.pantherahive/fleet-mcp`), use DNS auth in step 4.
 2. **Publish the package** — the registry verifies package ownership against the npm artifact:
    ```bash
    npm publish --access public

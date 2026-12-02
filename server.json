@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.TODO-YOUR-GITHUB-USERNAME/panthera-fleet-mcp",
+  "name": "io.github.Hotwodi/panthera-fleet-mcp",
   "title": "Panthera Fleet HVAC",
   "description": "HVAC fleet orchestration: telemetry, trends, alarms, diagnostics, gated setpoint writes.",
   "repository": {
-    "url": "https://github.com/TODO-YOUR-GITHUB-USERNAME/panthera-fleet-mcp",
+    "url": "https://github.com/Hotwodi/MCP-Pantherahiveapps",
     "source": "github"
   },
   "version": "1.0.0",

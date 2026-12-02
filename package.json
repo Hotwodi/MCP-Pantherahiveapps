@@ -40,5 +40,9 @@
   "engines": {
     "node": ">=18"
   },
-  "mcpName": "io.github.TODO-YOUR-GITHUB-USERNAME/panthera-fleet-mcp"
+  "mcpName": "io.github.Hotwodi/panthera-fleet-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hotwodi/MCP-Pantherahiveapps.git"
+  }
 }

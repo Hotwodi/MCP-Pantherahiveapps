@@ -3,11 +3,11 @@
   "name": "io.github.Hotwodi/panthera-fleet-mcp",
   "title": "Panthera Fleet HVAC",
   "description": "HVAC fleet orchestration: telemetry, trends, alarms, diagnostics, gated setpoint writes.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://panthera-fleet-mcp.hotwodi4.workers.dev/mcp"
+      "url": "https://mcp.pantherahive.com/mcp"
     }
   ]
 }

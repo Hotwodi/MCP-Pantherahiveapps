@@ -3,42 +3,11 @@
   "name": "io.github.Hotwodi/panthera-fleet-mcp",
   "title": "Panthera Fleet HVAC",
   "description": "HVAC fleet orchestration: telemetry, trends, alarms, diagnostics, gated setpoint writes.",
-  "repository": {
-    "url": "https://github.com/Hotwodi/MCP-Pantherahiveapps",
-    "source": "github"
-  },
   "version": "1.0.0",
-  "packages": [
+  "remotes": [
     {
-      "registryType": "npm",
-      "identifier": "panthera-fleet-mcp",
-      "version": "1.0.0",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "MCP_TRANSPORT",
-          "description": "Set to 'http' to run as a remote streamable-HTTP server instead of stdio",
-          "isRequired": false,
-          "format": "string",
-          "isSecret": false
-        },
-        {
-          "name": "MCP_API_KEY",
-          "description": "Bearer key required on requests when running in http mode (optional; set for hosted deployments)",
-          "isRequired": false,
-          "format": "string",
-          "isSecret": true
-        },
-        {
-          "name": "PORT",
-          "description": "Port for http mode (default 3000)",
-          "isRequired": false,
-          "format": "number",
-          "isSecret": false
-        }
-      ]
+      "type": "streamable-http",
+      "url": "https://panthera-fleet-mcp.hotwodi4.workers.dev/mcp"
     }
   ]
 }
